@@ -1,9 +1,12 @@
 === Check Tags Descr ===
 Contributors: matmattia
+Donate link: https://www.paypal.com/donate/?hosted_button_id=MQVMRTV6PW4AQ
 Tags: tags, description
 Requires at least: 3.0.0
-Tested up to: 3.0.1
-Stable tag: trunk
+Tested up to: 7.2
+Stable tag: 1.1.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 It lists all tags that don't have description.
 
@@ -20,9 +23,13 @@ Check Tags Descr lists all tags that don't have description. You can add a descr
 
 = Where I can find the italian support? =
 
-[Here!](http://www.matriz.it/projects/check_tags_descr/)
+[Here!](https://www.matriz.it/projects/check_tags_descr/)
 
 == Changelog ==
+
+= 1.1.0 =
+* Deleted deprecated WordPress functions.
+* PHP and JavaScript optimizations.
 
 = 1.0 =
 * First stable version.
